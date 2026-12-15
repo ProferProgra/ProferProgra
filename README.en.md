@@ -25,6 +25,8 @@
 
 [**Browse the complete visual catalog**](https://github.com/ProferProgra/profer-showcase/blob/main/README.en.md) · [Open the interactive gallery](https://proferprogra.github.io/profer-showcase/#works)
 
+[Recent additions](https://github.com/ProferProgra/profer-showcase/blob/main/README.en.md#recent)
+
 ## Public showcase activity
 <a href="https://github.com/ProferProgra/profer-showcase/commits/main/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/activity-dark.svg"><img src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/activity-light.svg" width="100%" alt="Commit activity in the public showcase only"></picture></a>
 

@@ -25,6 +25,8 @@
 
 [**Открыть полный визуальный каталог**](https://github.com/ProferProgra/profer-showcase) · [Открыть интерактивную витрину](https://proferprogra.github.io/profer-showcase/#works)
 
+[Последние добавления](https://github.com/ProferProgra/profer-showcase#recent)
+
 ## Активность открытой витрины
 <a href="https://github.com/ProferProgra/profer-showcase/commits/main/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/activity-dark.svg"><img src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/activity-light.svg" width="100%" alt="Commit activity in the public showcase only"></picture></a>
 
