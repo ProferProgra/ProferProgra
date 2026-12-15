@@ -1,31 +1,41 @@
-<div align="center">
-  <a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/profer-banner.svg" alt="Profer Studio — официальный сайт"></a>
-  <h1>Profer Studio</h1>
-  <p>Дизайн и разработка цифровых продуктов.</p>
-  <p><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><strong>Официальный сайт</strong></a> · <a href="https://proferprogra.github.io/profer-showcase/"><strong>45 интерактивных работ</strong></a> · <a href="https://proferprogra.github.io/profer-showcase/#brief"><strong>Обсудить проект</strong></a></p>
-</div>
+<div align="center"><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/header-dark.png"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/header-light.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/header-dark.gif"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/header-light.gif"><img src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/header-dark.png" width="100%" alt="Profer Studio — Design. Engineering. Experience."></picture></a></div>
 
-## Попробуйте наши работы
+<div align="center"><strong>Дизайн и разработка цифровых продуктов. Смотрите работы, пробуйте демо или начните с брифа.</strong><br><br><a href="https://modern-works-catalog-45.dociledoor16.chatgpt.site/">Официальный сайт</a> &nbsp;·&nbsp; <a href="https://proferprogra.github.io/profer-showcase/">Интерактивные демо</a> &nbsp;·&nbsp; <a href="https://proferprogra.github.io/profer-showcase/#brief">Обсудить проект</a> &nbsp;·&nbsp; <a href="https://github.com/ProferProgra/ProferProgra/blob/main/README.en.md">EN</a></div>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/summary-dark.svg"><img src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/summary-light.svg" width="100%" alt="Current total projects, interactive demos, and demo categories"></picture>
+
+## Найти работу по направлению
+<div align="center"><a href="https://github.com/ProferProgra/profer-showcase#catalogs">Каталоги</a> &nbsp;·&nbsp; <a href="https://github.com/ProferProgra/profer-showcase#analytics">Аналитика</a> &nbsp;·&nbsp; <a href="https://github.com/ProferProgra/profer-showcase#design">Дизайн</a> &nbsp;·&nbsp; <a href="https://github.com/ProferProgra/profer-showcase#calculators">Калькуляторы</a> &nbsp;·&nbsp; <a href="https://github.com/ProferProgra/profer-showcase#management">Управление</a> &nbsp;·&nbsp; <a href="https://github.com/ProferProgra/profer-showcase#documents">Документы</a> &nbsp;·&nbsp; <a href="https://github.com/ProferProgra/profer-showcase#portfolio">Из портфолио</a></div>
+
+## Работы в движении
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=palette-lab"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/palette-motion.gif" alt="Palette Room"></a><br><strong>Palette Room</strong><br>Цвет и контраст</td>
-<td width="50%" valign="top"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=traffic-scope"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/traffic-motion.gif" alt="Traffic Scope"></a><br><strong>Traffic Scope</strong><br>Интерактивная аналитика</td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=palette-lab"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/palette-lab.webp"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/palette-motion.gif" alt="Palette Room"></picture></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=palette-lab">Palette Room</a></strong><br><sub>Подбор пары цветов и расчёт контрастности текста.</sub></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=traffic-scope"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/traffic-scope.webp"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/traffic-motion.gif" alt="Traffic Scope"></picture></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=traffic-scope">Traffic Scope</a></strong><br><sub>Дашборд условного трафика по каналам.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://proferprogra.github.io/profer-showcase/demos/forma.html"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/forma.webp" alt="Forma Lab"></a><br><strong>Forma Lab</strong><br>Мебельный каталог</td>
-<td width="50%" valign="top"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=task-board"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/task-motion.gif" alt="Task Lane"></a><br><strong>Task Lane</strong><br>Управление задачами</td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/forma.html"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/forma.webp" alt="Forma Lab"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/forma.html">Forma Lab</a></strong><br><sub>Интерактивный каталог мебели: фильтры, избранное.</sub></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=task-board"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/task-board.webp"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/task-motion.gif" alt="Task Lane"></picture></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/lab.html?project=task-board">Task Lane</a></strong><br><sub>Доска задач с добавлением карточек и сменой статуса.</sub></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/brief.html"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/brief.webp" alt="Brief Studio"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/brief.html">Brief Studio</a></strong><br><sub>Конфигуратор проекта и предварительная оценка.</sub></td>
+<td valign="top" width="50%"><a href="https://proferprogra.github.io/profer-showcase/demos/brand.html"><img width="100%" src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/previews/brand.webp" alt="Brand Atelier"></a><br><strong><a href="https://proferprogra.github.io/profer-showcase/demos/brand.html">Brand Atelier</a></strong><br><sub>Лаборатория айдентики, компонентов и CSS-токенов.</sub></td>
 </tr>
 </table>
 
-[**Открыть все 45 демо**](https://proferprogra.github.io/profer-showcase/#works) · [Репозиторий-витрина](https://github.com/ProferProgra/profer-showcase)
+[**Открыть полный визуальный каталог**](https://github.com/ProferProgra/profer-showcase) · [Открыть интерактивную витрину](https://proferprogra.github.io/profer-showcase/#works)
 
-## Направления
+## Активность открытой витрины
+<a href="https://github.com/ProferProgra/profer-showcase/commits/main/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/activity-dark.svg"><img src="https://raw.githubusercontent.com/ProferProgra/profer-showcase/main/assets/readme/activity-light.svg" width="100%" alt="Commit activity in the public showcase only"></picture></a>
 
-Сайты и приложения, визуальная айдентика, прикладная автоматизация, данные, документы, графика и медиа.
+Только изменения публичной витрины; частные репозитории не учитываются.
 
 ## Начнём с задачи
+Сайты и приложения · Айдентика · Автоматизация · Документы и аналитика · Графика и motion.
 
-[Интерактивный бриф](https://proferprogra.github.io/profer-showcase/#brief) · [Freelancium](https://freelancium.ru/u/proferstudio) · [CONTRACTIS](https://contractis.ru/profile/1663?view=performer)
+[**Обсудить проект**](https://proferprogra.github.io/profer-showcase/#brief) · [Freelancium](https://freelancium.ru/u/proferstudio) · [CONTRACTIS](https://contractis.ru/profile/1663?view=performer) · [Официальный сайт](https://modern-works-catalog-45.dociledoor16.chatgpt.site/)
 
-*Витрина включает собственные концепты и демонстрации на условных данных.*
+Выберите направление и опишите задачу. Бриф скачивается или копируется; данные автоматически не отправляются.
+
+---
+В витрине представлены самостоятельные концепты и демонстрации на условных данных, а не заявленные клиентские заказы.
